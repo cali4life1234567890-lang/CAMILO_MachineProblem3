@@ -1,0 +1,9 @@
+﻿@{
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+    var action = ViewContext.RouteData.Values["action"]?.ToString();
+}
+
+@if (controller == "StudentProfile" && action == "Index")
+{
+    <h1>Student Profile</h1>
+}
